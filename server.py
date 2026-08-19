@@ -5,7 +5,7 @@ from psycopg2.extras import RealDictCursor
 from mcp.server import MCPServer
 
 
-# Initialize MCP server
+
 mcp = MCPServer("Employee Leave Tracker - Postgres")
 
 
