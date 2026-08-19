@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "employee-leaves": {
+      "command": "<abs path to virtual env>.venv/bin/python",
+      "args": [
+        "<abs path to server.py>mcp/server.py"
+      ],
+      "env": {
+        "DATABASE_URL": "postgresql://postgres:postgres@localhost:5432/postgres <database path - local for testing>"
+      }
+    }
+  }
